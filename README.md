@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0051-n-queens) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0037-sudoku-solver) |
 | [0063-unique-paths-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0542-01-matrix) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0037-sudoku-solver) |
 | [0217-contains-duplicate](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0217-contains-duplicate) |
 | [0721-accounts-merge](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0721-accounts-merge) |
 | [0904-fruit-into-baskets](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0904-fruit-into-baskets) |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0051-n-queens) |
@@ -314,9 +318,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0051-n-queens) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0014-longest-common-prefix) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
