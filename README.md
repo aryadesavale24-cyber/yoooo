@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0047-permutations-ii) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0014-longest-common-prefix) |
 | [0079-word-search](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0115-distinct-subsequences) |
 | [0316-remove-duplicate-letters](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0316-remove-duplicate-letters) |
@@ -313,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0051-n-queens) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
