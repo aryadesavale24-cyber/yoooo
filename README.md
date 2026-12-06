@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0066-plus-one) |
+| [0224-basic-calculator](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0224-basic-calculator) |
 | [0263-ugly-number](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0263-ugly-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0628-maximum-product-of-three-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aryadesavale24-cyber/yoooo/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0115-distinct-subsequences) |
+| [0224-basic-calculator](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0224-basic-calculator) |
 | [0316-remove-duplicate-letters](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0316-remove-duplicate-letters) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0678-valid-parenthesis-string](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0678-valid-parenthesis-string) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0224-basic-calculator](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0224-basic-calculator) |
 | [0316-remove-duplicate-letters](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0316-remove-duplicate-letters) |
 | [0678-valid-parenthesis-string](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0907-sum-of-subarray-minimums) |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0021-merge-two-sorted-lists) |
+| [0224-basic-calculator](https://github.com/aryadesavale24-cyber/yoooo/tree/master/0224-basic-calculator) |
 ## Tree
 |  |
 | ------- |
