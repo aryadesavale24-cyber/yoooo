@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-SELECT id, COUNT(*) AS num
+SELECT id, COUNT(id) AS num
 FROM (
     SELECT requester_id AS id
     FROM RequestAccepted
@@ -10,5 +10,5 @@ FROM (
     FROM RequestAccepted
 ) AS temp
 GROUP BY id
-ORDER BY num DESC
+ORDER BY count(*) DESC
 LIMIT 1;
